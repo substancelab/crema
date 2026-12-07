@@ -18,6 +18,7 @@ def product_number(service)
     "Application development" => 1,
     "Application setup" => 1,
     "Code review" => 7,
+    "Data Delivery" => 7,
     "Deployment" => 8,
     "Design implementation" => 1,
     "Documentation" => 7,
